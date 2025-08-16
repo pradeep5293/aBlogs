@@ -1,0 +1,12 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.8.2
+pydantic-settings==2.3.4
+SQLAlchemy==2.0.31
+python-dotenv==1.0.1
+requests==2.32.3
+httpx==0.27.0
+APScheduler==3.10.4
+duckduckgo-search==6.2.13
+openai==1.40.2
+email-validator==2.2.0
